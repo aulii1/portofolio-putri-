@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Putri Aulia Humairoh Siswi TKJ Kelas 10</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to bottom, #DDA0DD, #E6E6FA); /* Gradien lilac: ungu muda ke lavender */
+            color: #333;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            overflow: auto; /* Diubah dari hidden ke auto agar bisa di-scroll */
+            position: relative;
+        }
+        /* Animasi Love: Hati jatuh */
+        .heart {
+            position: absolute;
+            font-size: 24px;
+            color: #FF69B4;
+            animation: fall 5s linear infinite;
+            pointer-events: none;
+        }
+        .heart:nth-child(1) { left: 10%; animation-delay: 0s; }
+        .heart:nth-child(2) { left: 20%; animation-delay: 1s; }
+        .heart:nth-child(3) { left: 30%; animation-delay: 2s; }
+        .heart:nth-child(4) { left: 40%; animation-delay: 3s; }
+        .heart:nth-child(5) { left: 50%; animation-delay: 4s; }
+        .heart:nth-child(6) { left: 60%; animation-delay: 5s; }
+        .heart:nth-child(7) { left: 70%; animation-delay: 6s; }
+        .heart:nth-child(8) { left: 80%; animation-delay: 7s; }
+        .heart:nth-child(9) { left: 90%; animation-delay: 8s; }
+        @keyframes fall {
+            0% { top: -50px; opacity: 1; }
+            100% { top: 100vh; opacity: 0; }
+        }
+        .container {
+            max-width: 800px;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+            margin: 20px; /* Tambahkan margin agar tidak menempel di tepi saat scroll */
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .header h1 {
+            margin: 0;
+            color: #BA55D3; /* Lilac */
+        }
+        .header p {
+            margin: 5px 0;
+            color: #9370DB; /* Medium purple */
+        }
+        .content {
+            display: flex;
+            align-items: center;
+            width: 100%;
+        }
+        .photo {
+            flex: 1;
+            text-align: center;
+        }
+        .photo img {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            border: 5px solid #DDA0DD;
+            object-fit: cover;
+        }
+        .info {
+            flex: 2;
+            padding-left: 20px;
+        }
+        .info h2 {
+            color: #BA55D3;
+        }
+        .info p {
+            line-height: 1.6;
+        }
+        .sections {
+            width: 100%;
+            margin-top: 20px;
+        }
+        .section {
+            margin-bottom: 20px;
+        }
+        .section h3 {
+            color: #9370DB;
+            border-bottom: 2px solid #DDA0DD;
+            padding-bottom: 5px;
+        }
+        .section ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        .section li {
+            margin-bottom: 10px;
+        }
+        footer {
+            text-align: center;
+            margin-top: 20px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <!-- Animasi Hati -->
+    <div class="heart">❤️</div>
+    <div class="heart">💖</div>
+    <div class="heart">💕</div>
+    <div class="heart">💗</div>
+    <div class="heart">💓</div>
+    <div class="heart">💞</div>
+    <div class="heart">💘</div>
+    <div class="heart">💝</div>
+    <div class="heart">💟</div>
+
+    <div class="container">
+        <div class="header">
+            <h1>Portofolio Saya</h1>
+            <p>Siswi TKJ Kelas 10</p>
+        </div>
+        <div class="content">
+            <div class="photo">
+                <img src="WhatsApp Image 2026-02-10 at 11.05.14.jpeg" alt="Foto Saya"> <!-- Ganti dengan path foto Anda -->
+            </div>
+            <div class="info">
+                <h2>Tentang Saya</h2>
+                <p>Halo! Saya Putri Aulia Humairoh kelas 10 jurusan Teknik Komputer dan Jaringan (TKJ). Saya sangat tertarik dengan dunia teknologi, terutama dalam hal jaringan komputer, pemrograman, dan desain web. Di sekolah, saya aktif dalam kegiatan ekstrakurikuler seperti klub IT dan olahraga.</p>
+            </div>
+        </div>
+        <div class="sections">
+            <div class="section">
+                <h3>Keahlian</h3>
+                <ul>
+                    <li>Pemrograman Dasar (HTML, CSS, JavaScript)</li>
+                    <li>Jaringan Komputer</li>
+                    <li>Desain Grafis Sederhana</li>
+                    <li>Troubleshooting Perangkat Keras</li>
+                </ul>
+            </div>
+            <div class="section">
+                <h3>Proyek dan Prestasi</h3>
+                <ul>
+                    <li>Membuat website sederhana untuk tugas sekolah</li>
+                    <li>Peserta lomba IT tingkat sekolah</li>
+                    <li>Belajar mandiri tentang cybersecurity</li>
+                </ul>
+            </div>
+            <div class="section">
+                <h3>Hobi dan Minat</h3>
+                <p>Saya suka membaca buku tentang teknologi, bermain game edukatif, dan berolahraga seperti badminton. Di waktu luang, saya juga suka membuat konten kreatif di media sosial tentang tips IT.</p>
+            </div>
+            <div class="section">
+                <h3>Kontak</h3>
+                <p>Email: aulia@example.com</p>
+                <p>Instagram: @puttt_ii1</p>
+            </div>
+        </div>
+        <footer>
+            <p>&copy; 2026 Portofolio Siswi TKJ. Dibuat dengan cinta.</p>
+        </footer>
+    </div>
+</body>
+</html>
